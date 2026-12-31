@@ -1,0 +1,39 @@
+:root{--main:#14483f;--dark:#0d312b;--accent:#ffc83d;--bg:#eef1f0;--card:#fff;--text:#1c2422}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text)}
+a{text-decoration:none;color:inherit}
+
+/* Navbar */
+header{background:var(--main);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding:12px 24px}
+.logo{font-size:26px;font-weight:800}
+.logo span{color:var(--accent)}
+.search{flex:1;min-width:220px;display:flex}
+.search input{flex:1;min-width:0;padding:11px;border:0;border-radius:6px 0 0 6px;font-size:15px}
+.search button,.btn{background:var(--accent);color:var(--text);border:0;padding:10px 18px;font-weight:700;cursor:pointer}
+.search button{border-radius:0 6px 6px 0}
+.links{display:flex;gap:20px;font-size:14px}
+nav{background:var(--dark);color:#fff;display:flex;gap:24px;padding:10px 24px;overflow-x:auto;white-space:nowrap;font-size:14px}
+nav a:hover,.links a:hover{color:var(--accent)}
+
+/* Hero banner */
+.hero{background:var(--accent);padding:56px 24px 110px}
+.hero h1{font-size:clamp(28px,5vw,48px);max-width:620px;line-height:1.15}
+.hero p{margin:12px 0 20px;font-size:18px}
+.hero .btn{background:var(--main);color:#fff;border-radius:6px;display:inline-block}
+
+/* Products */
+main{max-width:1200px;margin:-60px auto 40px;padding:0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);padding:16px;border-radius:8px;display:flex;flex-direction:column;gap:8px}
+.pic{height:180px;background:#f3f5f4;border-radius:6px;display:grid;place-items:center;font-size:84px}
+.card h3{font-size:16px}
+.stars{color:#b77900;font-size:14px}
+.price{font-size:22px;font-weight:700}
+.price del{font-size:14px;color:#666;font-weight:400;margin-left:6px}
+.card .btn{border-radius:20px;margin-top:auto}
+.btn:hover{filter:brightness(.92)}
+
+/* Footer */
+.top{display:block;text-align:center;background:var(--main);color:#fff;padding:14px}
+footer{background:var(--dark);color:#cfdcd9;text-align:center;padding:28px;font-size:14px}
